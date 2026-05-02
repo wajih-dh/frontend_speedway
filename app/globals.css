@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* 1. Configuration Alwen Standard (Safe for Turbopack) */
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --card: #f8fafc;
+  --primary: #FF6B00;
+  --border: #e2e8f0;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #f8fafc;
+  --card: #111111;
+  --primary: #FF6B00;
+  --border: #262626;
+}
+
+/* 2. Base Style - El body bech yaqra el variables toul */
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+/* 3. Utilities standard - May-crashouch el engine */
+.btn-orange {
+  background-color: #FF6B00;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.card-agent {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
